@@ -1,0 +1,13 @@
+{
+  "$schema": "../set-schema.json",
+  "source": "rebrickable",
+  "setNumber": "31379-1",
+  "name": "Fierce Dinosaur",
+  "img": "./img/31379-1.png",
+  "year": 2026,
+  "themeId": "672",
+  "themes": ["22", "672"],
+  "parts": 283,
+  "wishlist": false,
+  "dateAdded": "2026-12-30"
+}
