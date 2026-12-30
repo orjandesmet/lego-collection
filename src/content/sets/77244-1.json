@@ -1,0 +1,13 @@
+{
+  "$schema": "../set-schema.json",
+  "source": "rebrickable",
+  "setNumber": "77244-1",
+  "name": "Mercedes-AMG F1 W15 Race Car",
+  "img": "./img/77244-1.png",
+  "year": 2025,
+  "themeId": "601",
+  "themes": ["601"],
+  "parts": 267,
+  "wishlist": false,
+  "dateAdded": "2026-12-30"
+}
