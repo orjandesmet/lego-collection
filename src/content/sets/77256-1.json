@@ -1,0 +1,13 @@
+{
+  "$schema": "../set-schema.json",
+  "source": "rebrickable",
+  "setNumber": "77256-1",
+  "name": "Time Machine from Back to the Future",
+  "img": "./img/77256-1.png",
+  "year": 2026,
+  "themeId": "601",
+  "themes": ["601"],
+  "parts": 357,
+  "wishlist": false,
+  "dateAdded": "2026-12-30"
+}
